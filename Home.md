@@ -7,7 +7,7 @@ Welcome to the chamber1 wiki!
   * MultiplyUsingString
 
 1. Find what type of triangle can be formed with given lengths of edges.
-  * Triangle
+  * Triangle - done
 
 2. Convert a given decimal number to binary representation.
   * DecimalToBinary
@@ -49,7 +49,7 @@ Welcome to the chamber1 wiki!
   * TwinPrime
 
 15. Find the factorial of a given number.
-  * Factorial
+  * Factorial - done
 
 16. Compute the largest
   * Anagram
@@ -74,7 +74,17 @@ Welcome to the chamber1 wiki!
 
 
 23. Find the max number that could be in put to problems 11 to 19. All possible primitive data types - byte, short, int, long.
-  * First 2 classes
+  * 11
+  * 12
+  * 13
+  * 14
+  * 15 done
+  * 16
+  * 17
+  * 18
+  * 19
+
+
 
 24. Use a byte to store the features of a Car such as ABS, Rear-view Camera, Power Steering, Power windows, AC, FM Radio, CD Player, MP3 Player. For a given byte display the features of a Car.
 
